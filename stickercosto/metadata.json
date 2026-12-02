@@ -1,0 +1,6 @@
+{
+  "name": "StickerCosto",
+  "description": "Calculadora profesional de costos de creación, precios de venta por tamaño, costos operativos y márgenes personalizados para emprendimientos de stickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
